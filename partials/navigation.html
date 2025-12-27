@@ -1,0 +1,49 @@
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+<div class="navbar-brand" style="display: flex; align-items: center;">
+    <!-- Link do PogodnyWieczorek -->
+    <a href="index.html" style="text-decoration: none; color: inherit; margin-right: 20px;">
+        PogodnyWieczorek
+    </a>
+
+    <!-- Link do KSM -->
+    <a href="https://ksm.rzeszow.pl/" 
+    style="display: flex; align-items: center; text-decoration: none; color: inherit;">
+
+        <img src="images/ksmdrz.png" alt="Logo KSM" style="height: 50px;">
+
+        <div class="d-none d-sm-block ms-2 ksm-text">
+        Katolickie Stowarzyszenie <br>
+        Młodzieży Diecezji Rzeszowskiej
+        </div>
+    </a>
+</div>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <!-- Pasek wyszukiwania -->
+            <div class="search-bar-wrapper w-100">
+                <form id="search-form" method="GET" action="search_results.html" class="d-flex w-100">
+                    <div class="input-group w-100">
+                        <input 
+                            type="text" 
+                            name="query" 
+                            class="form-control" 
+                            id="search-bar" 
+                            placeholder="Jakich treści szukasz?" 
+                            required 
+                            autocomplete="off"
+                        >
+                        <button type="submit" class="btn btn-primary" id="search-button">
+                            <i class="fas fa-search"></i> Szukaj
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</nav>
